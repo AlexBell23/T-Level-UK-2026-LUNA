@@ -1,0 +1,482 @@
+/* ============================================
+   LIGHT MODE (DEFAULT)
+   ============================================ */
+
+/* Main body styling */
+body {
+    background-color: #F2F2F2;
+    color: #323F5E;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Main content container */
+#account_info,
+#accounts_sign_in {
+    max-width: 600px;
+    margin: 80px auto 50px auto; /* Increased top margin from 50px to 80px */
+    padding: 40px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+#accounts_sign_in:hover {
+    background-color: #FAFAFA;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Account info section */
+#account_info {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Info sections (username, email, phone) */
+.info-section {
+    margin-bottom: 25px;
+}
+
+.info-section:last-of-type {
+    margin-bottom: 0;
+}
+
+/* User info display */
+#account_info span {
+    display: block;
+    font-size: 18px;
+    font-weight: 500;
+    color: #323F5E;
+    padding: 15px 20px;
+    background-color: #F2F2F2;
+    border-radius: 8px;
+    border-left: 4px solid #F9900D;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Buttons */
+#account_info button {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #F9900D;
+    color: #FFFFFF;
+    width: 100%;
+    max-width: 300px;
+}
+
+#account_info button:hover {
+    background-color: #e6890a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(249, 144, 13, 0.4);
+}
+
+#account_info button:active {
+    transform: translateY(0);
+}
+
+/* Section divider */
+.section-divider {
+    border: none;
+    border-top: 2px solid #E5E7EB;
+    margin: 30px 0;
+}
+
+/* Security section (password and logout) */
+.security-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Change password button */
+#change_pass_btn {
+    background-color: #146EB4;
+    max-width: 300px;
+}
+
+#change_pass_btn:hover {
+    background-color: #0f5a94;
+    box-shadow: 0 4px 12px rgba(20, 110, 180, 0.4);
+}
+
+/* Logout button special styling */
+#logout_btn {
+    background-color: #dc3545 !important;
+    max-width: 200px;
+}
+
+#logout_btn:hover {
+    background-color: #c82333 !important;
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.4) !important;
+}
+
+/* Sign in prompt section */
+#accounts_sign_in {
+    text-align: center;
+}
+
+#accounts_sign_in h2 {
+    color: #323F5E;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+/* ============================================
+   POPUP STYLES
+   ============================================ */
+
+[popover] {
+    background-color: #FFFFFF;
+    border: 2px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+    max-width: 450px;
+    width: 90%;
+    color: #323F5E;
+    transition: all 0.3s ease;
+}
+
+[popover]::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+}
+
+/* Popup headings */
+[popover] h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #F9900D;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Error messages in popups */
+[popover] p[id$="_error"] {
+    min-height: 20px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Form labels */
+[popover] label {
+    display: block;
+    margin-bottom: 8px;
+    color: #323F5E;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Form inputs */
+[popover] input[type="text"],
+[popover] input[type="email"],
+[popover] input[type="tel"],
+[popover] input[type="password"] {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+    border: 2px solid #E5E7EB;
+    border-radius: 8px;
+    background-color: #F2F2F2;
+    color: #323F5E;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+[popover] input:focus {
+    outline: none;
+    border-color: #146EB4;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(20, 110, 180, 0.1);
+}
+
+[popover] input::placeholder {
+    color: #6B7280;
+}
+
+/* Popup buttons */
+[popover] button {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+/* Primary button (confirm actions) */
+[popover] button[id^="confirm_"] {
+    background-color: #F9900D;
+    color: #FFFFFF;
+}
+
+[popover] button[id^="confirm_"]:hover {
+    background-color: #e6890a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(249, 144, 13, 0.4);
+}
+
+/* Cancel button */
+[popover] button[popovertargetaction="hide"] {
+    background-color: #E5E7EB;
+    color: #323F5E;
+}
+
+[popover] button[popovertargetaction="hide"]:hover {
+    background-color: #D1D5DB;
+}
+
+[popover] button:active {
+    transform: translateY(0);
+}
+
+/* Success message styling */
+.success-message {
+    color: #4caf50;
+    background-color: rgba(76, 175, 80, 0.1);
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 4px solid #4caf50;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #FFFFFF;
+    color: #6B7280;
+    margin-top: 50px;
+    border-top: 2px solid #E5E7EB;
+    transition: all 0.3s ease;
+}
+
+/* ============================================
+   DARK MODE
+   ============================================ */
+
+body.dark-mode {
+    background-color: #000000;
+    color: #F2F2F2;
+}
+
+.dark-mode #account_info,
+.dark-mode #accounts_sign_in {
+    background-color: #323F5E;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode #accounts_sign_in:hover {
+    background-color: #3a4766;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.dark-mode #account_info span {
+    color: #F2F2F2;
+    background-color: #1a1a1a;
+    border-left: 4px solid #F9900D;
+}
+
+.dark-mode #account_info button {
+    background-color: #F9900D;
+    color: #000000;
+}
+
+.dark-mode #account_info button:hover {
+    background-color: #ff9f1a;
+    box-shadow: 0 4px 12px rgba(249, 144, 13, 0.5);
+}
+
+.dark-mode .section-divider {
+    border-top: 2px solid #146EB4;
+}
+
+.dark-mode #change_pass_btn {
+    background-color: #146EB4;
+    color: #F2F2F2;
+}
+
+.dark-mode #change_pass_btn:hover {
+    background-color: #1a8ad6;
+    box-shadow: 0 4px 12px rgba(20, 110, 180, 0.5);
+}
+
+.dark-mode #accounts_sign_in h2 {
+    color: #F2F2F2;
+}
+
+/* Dark mode popup styles */
+.dark-mode [popover] {
+    background-color: #323F5E;
+    border: 2px solid #146EB4;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
+    color: #F2F2F2;
+}
+
+.dark-mode [popover]::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.dark-mode [popover] h2 {
+    color: #F9900D;
+}
+
+.dark-mode [popover] label {
+    color: #F2F2F2;
+}
+
+.dark-mode [popover] input[type="text"],
+.dark-mode [popover] input[type="email"],
+.dark-mode [popover] input[type="tel"],
+.dark-mode [popover] input[type="password"] {
+    border: 2px solid #146EB4;
+    background-color: #1a1a1a;
+    color: #F2F2F2;
+}
+
+.dark-mode [popover] input:focus {
+    border-color: #F9900D;
+    background-color: #000000;
+    box-shadow: 0 0 0 3px rgba(249, 144, 13, 0.2);
+}
+
+.dark-mode [popover] input::placeholder {
+    color: #6B7280;
+}
+
+.dark-mode [popover] button[id^="confirm_"] {
+    background-color: #F9900D;
+    color: #000000;
+}
+
+.dark-mode [popover] button[id^="confirm_"]:hover {
+    background-color: #ff9f1a;
+    box-shadow: 0 4px 12px rgba(249, 144, 13, 0.5);
+}
+
+.dark-mode [popover] button[popovertargetaction="hide"] {
+    background-color: #146EB4;
+    color: #F2F2F2;
+}
+
+.dark-mode [popover] button[popovertargetaction="hide"]:hover {
+    background-color: #1a8ad6;
+}
+
+.dark-mode footer {
+    background-color: #323F5E;
+    color: #F2F2F2;
+    border-top: 2px solid #146EB4;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    #account_info,
+    #accounts_sign_in {
+        margin: 50px 20px 30px 20px; /* Adjusted for mobile */
+        padding: 25px;
+    }
+
+    #account_info button {
+        max-width: 100%;
+    }
+
+    #logout_btn {
+        max-width: 100% !important;
+    }
+
+    #change_pass_btn {
+        max-width: 100% !important;
+    }
+
+    .setting-nav-link {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+
+    [popover] {
+        padding: 20px;
+        max-width: 95%;
+    }
+
+    [popover] h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    #account_info span {
+        font-size: 16px;
+        padding: 12px 15px;
+    }
+
+    #account_info button {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .navbar.setting {
+        flex-wrap: wrap;
+    }
+
+    .setting-nav-link {
+        padding: 10px 20px;
+    }
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#account_info {
+    animation: fadeIn 0.5s ease;
+}
+
+/* Loading state (optional) */
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+button:disabled:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+/* ============================================
+   FIX NAVBAR FONT CONSISTENCY
+   ============================================ */
+
+/* Prevent body font from affecting navbar */
+.navbar,
+.navbar * {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}

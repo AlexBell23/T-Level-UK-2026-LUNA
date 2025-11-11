@@ -1,0 +1,165 @@
+/* ============================================
+   CSS CUSTOM PROPERTIES - DESIGN TOKENS
+   T-Levels Bridge Design System
+   ============================================ */
+
+:root {
+    /* ============================================
+       COLOR PALETTE
+       ============================================ */
+    
+    /* Primary Colors */
+    --primary-orange: #F9900D;
+    --primary-orange-hover: #e6890a;
+    --primary-orange-active: #d67f08;
+    
+    --primary-blue: #146EB4;
+    --primary-blue-hover: #0f5a94;
+    --primary-blue-active: #0d4a7a;
+    
+    /* Neutrals */
+    --dark-navy: #232F3E;
+    --dark-navy-light: #323F5E;
+    
+    --white: #FFFFFF;
+    --black: #000000;
+    
+    --gray-50: #F2F2F2;
+    --gray-100: #E5E7EB;
+    --gray-200: #D1D5DB;
+    --gray-300: #a0aec0;
+    --gray-400: #6B7280;
+    --gray-500: #4B5563;
+    
+    /* ============================================
+       SEMANTIC COLORS
+       ============================================ */
+    
+    --text-primary: #323F5E;
+    --text-secondary: #6B7280;
+    --text-light: #a0aec0;
+    
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F2F2F2;
+    --bg-tertiary: #E5E7EB;
+    
+    --border-light: #E5E7EB;
+    --border-medium: #D1D5DB;
+    --border-dark: #a0aec0;
+    
+    /* ============================================
+       SPACING SCALE
+       ============================================ */
+    
+    --spacing-xs: 0.5rem;    /* 8px */
+    --spacing-sm: 1rem;      /* 16px */
+    --spacing-md: 1.5rem;    /* 24px */
+    --spacing-lg: 2rem;      /* 32px */
+    --spacing-xl: 3rem;      /* 48px */
+    --spacing-2xl: 4rem;     /* 64px */
+    
+    /* ============================================
+       TYPOGRAPHY
+       ============================================ */
+    
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    
+    --font-size-xs: 0.75rem;   /* 12px */
+    --font-size-sm: 0.875rem;  /* 14px */
+    --font-size-base: 1rem;    /* 16px */
+    --font-size-lg: 1.125rem;  /* 18px */
+    --font-size-xl: 1.25rem;   /* 20px */
+    --font-size-2xl: 1.5rem;   /* 24px */
+    --font-size-3xl: 2rem;     /* 32px */
+    --font-size-4xl: 2.5rem;   /* 40px */
+    
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.8;
+    
+    /* ============================================
+       BORDERS & RADIUS
+       ============================================ */
+    
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 50%;
+    
+    --border-width-thin: 1px;
+    --border-width-medium: 2px;
+    --border-width-thick: 3px;
+    
+    /* ============================================
+       SHADOWS
+       ============================================ */
+    
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.2);
+    --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.25);
+    
+    --shadow-blue-sm: 0 2px 8px rgba(20, 110, 180, 0.2);
+    --shadow-blue-md: 0 4px 12px rgba(20, 110, 180, 0.3);
+    --shadow-orange-sm: 0 2px 8px rgba(249, 144, 13, 0.3);
+    --shadow-orange-md: 0 4px 12px rgba(249, 144, 13, 0.4);
+    
+    /* ============================================
+       TRANSITIONS
+       ============================================ */
+    
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+    
+    --transition-all: all 0.3s ease;
+    --transition-colors: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    --transition-transform: transform 0.3s ease;
+    
+    /* ============================================
+       Z-INDEX SCALE
+       ============================================ */
+    
+    --z-dropdown: 1000;
+    --z-sticky: 1020;
+    --z-fixed: 1030;
+    --z-modal-backdrop: 1040;
+    --z-modal: 1050;
+    --z-popover: 1060;
+    --z-tooltip: 1070;
+}
+
+/* ============================================
+   DARK MODE OVERRIDES
+   ============================================ */
+
+.dark-mode {
+    /* Text Colors */
+    --text-primary: #F2F2F2;
+    --text-secondary: #a0aec0;
+    --text-light: #6B7280;
+    
+    /* Backgrounds */
+    --bg-primary: #000000;
+    --bg-secondary: #1a1a1a;
+    --bg-tertiary: #232F3E;
+    
+    /* Borders */
+    --border-light: #323F5E;
+    --border-medium: #3a3a3a;
+    --border-dark: #4B5563;
+    
+    /* Shadows */
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.6);
+    --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.7);
+}

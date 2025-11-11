@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../styles/variables.css">  <!-- MOVED TO FIRST -->
+        <link rel="stylesheet" href="../styles/navbar.css">
+        <link rel="stylesheet" href="../styles/settings_changer.css">
+        <link rel="stylesheet" href="../styles/form.css">
+        <link rel="stylesheet" href="../styles/global.css">
+        <link rel="stylesheet" href="../styles/chatbot-page.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>T-Level Hub</title>
+    </head>
+    <body>
+        
+        <!--page navigation-->
+        <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"> 
+                <img class="logo-light" height="70px" src="../../assets/logo-light.png" alt="T-Levels Bridge Logo">
+                <img class="logo-dark" height="67px" src="../../assets/logo-dark.png" alt="T-Levels Bridge Logo">
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-dropdown">
+                    <a class="nav-link" id="home_nav" href="../index.html">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../index.html#hero" class="dropdown-link">Overview</a></li>
+                        <li><a href="../index.html#stats" class="dropdown-link">2024 Results</a></li>
+                        <li><a href="../index.html#features" class="dropdown-link">Why T-Levels?</a></li>
+                        <li><a href="../index.html#what-are-tlevels" class="dropdown-link">What Are T-Levels?</a></li>
+                        <li><a href="../index.html#success-stories" class="dropdown-link">Success Stories</a></li>
+                    </ul>
+                </li>
+                <li><a class="nav-link" id="resource_nav" href="resources.html">Resources</a></li>
+                <!-- <li><a class="nav-link active" id="chatbot_nav" href="chatbot.html">Chat Bot</a></li> -->
+                <li><a class="nav-link" id="settings_nav" href="options_settings.html">Settings</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" title="Toggles light & dark" aria-label="auto" aria-live="polite">
+                    <svg class="sun-and-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+                        <mask class="moon" id="moon-mask">
+                        <rect x="0" y="0" width="100%" height="100%" fill="white" />
+                        <circle cx="24" cy="10" r="6" fill="black" />
+                        </mask>
+                        <circle class="sun" cx="12" cy="12" r="6" mask="url(#moon-mask)" fill="currentColor" />
+                        <g class="sun-beams" stroke="currentColor">
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </g>
+                    </svg>
+                    </button>
+                </li>
+                <li><a class="sign-in-btn" id="sign_in_nav">Sign In</a></li>
+                <li><a class="sign-in-btn" id="profile_nav" href="accounts_settings.html">Profile</a></li>
+            </ul>  
+        </div>
+        </nav> 
+
+        <div id="messaging">
+            
+            <div id="messageContainer"></div>
+            
+            <div id="footer">
+                <input type="text" id="enterquestion" placeholder="Ask me anything about T-Levels...">
+                <button id="textoutput" type="button" onclick="displaytext()">
+                    <i >➤</i>
+                </button>
+            </div>
+        </div>
+
+        <!--sign in popup-->
+        <div id="sign_in_container"></div>
+        <!--create account popup-->
+        <div id="create_acc_container"></div>
+
+        <script src="../scripts/toast.js"></script>
+        <script src="../scripts/scroll-to-top.js"></script>
+        <script src="../scripts/keyboard-shortcuts.js"></script>
+        <script src="../scripts/smooth-scroll.js"></script>
+        <script src="../scripts/theme_toggle.js"></script>
+        <script src="../scripts/screen_reader.js"></script>
+        <script src="../scripts/create_acc_popup.js"></script>
+        <script src="../scripts/sign_in_popup.js"></script>
+        <script src="../scripts/settings_changer.js"></script>
+        <script src="../scripts/chatbot.js"></script>
+    </body>
+</html>

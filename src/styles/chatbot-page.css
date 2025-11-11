@@ -1,0 +1,411 @@
+/* ============================================
+   CHATBOT PAGE STYLES
+   ============================================ */
+
+/* Better formatting for AI responses */
+.bot-bubble strong {
+    color: #ff6b35;
+    font-weight: bold;
+}
+
+/* Lists - Reduced spacing and fixed indentation */
+.bot-bubble ul,
+.bot-bubble ol {
+    margin: 6px 0;
+    padding-left: 20px;
+}
+
+.bot-bubble li {
+    margin: 3px 0;
+    line-height: 1.5;
+    padding-left: 4px;
+}
+
+.bot-bubble ul {
+    list-style-type: disc;
+}
+
+.bot-bubble ul li {
+    list-style-type: disc;
+}
+
+.bot-bubble ol {
+    list-style-type: decimal;
+}
+
+.bot-bubble ol li {
+    list-style-type: decimal;
+}
+
+/* Paragraphs */
+.bot-bubble p {
+    margin: 6px 0;
+    line-height: 1.6;
+}
+
+.bot-bubble p:first-child {
+    margin-top: 0;
+}
+
+.bot-bubble p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tighter spacing between paragraphs and lists */
+.bot-bubble ul + p,
+.bot-bubble ol + p {
+    margin-top: 8px;
+}
+
+.bot-bubble p + ul,
+.bot-bubble p + ol {
+    margin-top: 6px;
+}
+
+/* Line breaks */
+.bot-bubble br {
+    display: block;
+    content: "";
+    margin: 4px 0;
+}
+
+/* Headings in bot messages */
+.bot-bubble strong:first-child {
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 8px;
+    color: #ff6b35;
+}
+
+/* Widget Button */
+#widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    height: clamp(50px, 8vw, 60px);
+    width: clamp(50px, 8vw, 60px);
+    border-radius: 50%;
+    background: linear-gradient(135deg, #146EB4 0%, #232F3E 100%);
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    z-index: 1000;
+}
+
+#widget:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Main Messaging Container - Centered and Responsive */
+#messaging {
+    width: clamp(400px, 55vw, 700px);
+    height: clamp(500px, 80vh, 90vh);
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: clamp(25px, 6vw, 40px);
+    display: flex;
+    flex-direction: column;
+    background: white;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    z-index: 1000;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Message Container - Now takes full height without header */
+#messageContainer {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 20px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 20px;
+}
+
+#messageContainer::-webkit-scrollbar {
+    width: 6px;
+}
+
+#messageContainer::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#messageContainer::-webkit-scrollbar-thumb {
+    background: #cbd5e0;
+    border-radius: 3px;
+}
+
+#messageContainer::-webkit-scrollbar-thumb:hover {
+    background: #a0aec0;
+}
+
+/* Message Styles */
+.bot-message, .user-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    animation: slideIn 0.3s ease-out;
+}
+
+.bot-message {
+    justify-content: flex-start;
+}
+
+.user-message {
+    justify-content: flex-end;
+}
+
+/* User message animations */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* Bot message animations */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* Bubble pop effect for emphasis */
+.message-group.user-message .message-bubble {
+    animation: bubblePop 0.3s ease-out 0.15s backwards;
+}
+
+@keyframes bubblePop {
+    0% {
+        transform: scale(0.85);
+    }
+    50% {
+        transform: scale(1.03);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Avatar fade in */
+.message-group.user-message .user-avatar,
+.message-group.bot-message .bot-avatar {
+    animation: fadeInAvatar 0.3s ease-out 0.2s backwards;
+}
+
+@keyframes fadeInAvatar {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ============================================
+   MESSAGE AVATARS - MATCHING WIDGET STYLE
+   ============================================ */
+
+.user-avatar,
+.bot-avatar {
+    height: 32px;
+    border-radius: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+    padding: 0 12px;
+    white-space: nowrap;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-avatar {
+    background: #FF9900;
+    color: white;
+}
+
+.bot-avatar {
+    background: #146EB4;
+    color: white;
+}
+
+/* Message bubble styles */
+.message-bubble {
+    max-width: clamp(250px, 70vw, 400px);
+    padding: clamp(8px, 2vw, 12px) clamp(12px, 3vw, 16px);
+    border-radius: 18px;
+    word-wrap: break-word;
+    font-size: clamp(12px, 2.5vw, 14px);
+    line-height: 1.4;
+}
+
+.bot-bubble {
+    background-color: #F2F2F2;
+    color: #232F3E;
+    border: 1px solid #e9ecef;
+    border-bottom-left-radius: 4px;
+}
+
+.user-bubble {
+    background-color: #146EB4;
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+/* Footer - Fixed at Bottom */
+#footer {
+    padding: clamp(12px, 2vw, 16px);
+    background: white;
+    border-top: 1px solid #e9ecef;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+#enterquestion {
+    flex: 1;
+    height: clamp(36px, 6vw, 44px);
+    padding: 0 clamp(12px, 2vw, 16px);
+    border: 2px solid #e2e8f0;
+    border-radius: 22px;
+    font-size: clamp(12px, 2.5vw, 14px);
+    outline: none;
+    transition: border-color 0.2s;
+    background: #F2F2F2;
+}
+
+#enterquestion:focus {
+    border-color: #146EB4;
+    background: white;
+}
+
+#enterquestion::placeholder {
+    color: #a0aec0;
+}
+
+#textoutput {
+    width: clamp(36px, 6vw, 44px);
+    height: clamp(36px, 6vw, 44px);
+    border-radius: 50%;
+    background-color: #FF9900;
+    border: none;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(255, 153, 0, 0.3);
+    font-size: clamp(12px, 2vw, 16px);
+}
+
+#textoutput:hover {
+    background-color: #e6890a;
+    transform: scale(1.05);
+}
+
+#textoutput:active {
+    transform: scale(0.95);
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+    #messaging {
+        width: clamp(350px, 90vw, 600px);
+        height: clamp(450px, 85vh, 90vh);
+        margin-top: clamp(15px, 4vw, 25px);
+    }
+    
+    #messageContainer {
+        padding: 15px;
+        gap: 12px;
+    }
+    
+    .message-bubble {
+        max-width: clamp(220px, 75vw, 350px);
+    }
+}
+
+@media (max-width: 480px) {
+    #messaging {
+        width: clamp(300px, 95vw, 100vw);
+        height: clamp(400px, 85vh, 90vh);
+        margin-top: clamp(10px, 3vw, 20px);
+    }
+    
+    .message-bubble {
+        max-width: clamp(200px, 85vw, 300px);
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 320px) {
+    #messaging {
+        margin-top: 5px;
+    }
+}
+
+/* Large screen adjustments */
+@media (min-width: 1400px) {
+    #messaging {
+        width: clamp(600px, 45vw, 800px);
+        height: clamp(600px, 75vh, 85vh);
+    }
+}
+
+/* Landscape orientation adjustments */
+@media (orientation: landscape) and (max-height: 600px) {
+    #messaging {
+        height: clamp(350px, 85vh, 90vh);
+        margin-top: 10px;
+    }
+}
+
+/* Animation for message appearance */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ensure dropdown appears above chatbot container */
+.navbar .dropdown-menu {
+    z-index: 1050 !important;
+}
+
+.navbar .nav-dropdown {
+    z-index: 1050;
+}

@@ -1,0 +1,555 @@
+/* ============================================
+   FORM & POPUP STYLES - LIGHT MODE (DEFAULT)
+   ============================================ */
+
+/* ============================================
+   POPUP BASE STYLES
+   ============================================ */
+
+[popover] {
+    background-color: #FFFFFF;
+    border: 2px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+    max-width: 450px;
+    width: 90%;
+    color: #323F5E;
+    transition: all 0.3s ease;
+    margin: auto;
+}
+
+[popover]::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+}
+
+/* Popup headings */
+[popover] h1,
+[popover] h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #F9900D;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* ============================================
+   ERROR & SUCCESS MESSAGES
+   ============================================ */
+
+/* Error messages in popups */
+[popover] p[id$="_error"],
+[popover] #error_message {
+    min-height: 20px;
+    margin-bottom: 15px;
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #dc3545;
+}
+
+/* Success messages */
+[popover] .success-message {
+    color: #4caf50;
+    background-color: rgba(76, 175, 80, 0.1);
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 4px solid #4caf50;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Form note styling */
+[popover] .form-note,
+[popover] p:last-of-type:not([id]) {
+    font-size: 13px;
+    color: #6B7280;
+    margin-top: 20px;
+    margin-bottom: 0;
+    padding: 10px;
+    background-color: #F2F2F2;
+    border-radius: 6px;
+    border-left: 3px solid #F9900D;
+    line-height: 1.5;
+}
+
+/* Real-time validation styling */
+[popover] input:invalid:not(:focus):not(:placeholder-shown) {
+    border-color: #dc3545;
+    background-color: rgba(220, 53, 69, 0.05);
+}
+
+[popover] input:valid:not(:placeholder-shown) {
+    border-color: #F9900D;
+    background-color: rgba(76, 175, 80, 0.05);
+}
+
+
+/* ============================================
+   FORM ELEMENTS
+   ============================================ */
+
+/* Form styling */
+[popover] form {
+    margin: 0;
+}
+
+/* Form labels */
+[popover] label,
+[popover] lable {
+    display: block;
+    margin-bottom: 8px;
+    color: #323F5E;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Form inputs */
+[popover] input[type="text"],
+[popover] input[type="email"],
+[popover] input[type="tel"],
+[popover] input[type="password"] {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+    border: 2px solid #E5E7EB;
+    border-radius: 8px;
+    background-color: #F2F2F2;
+    color: #323F5E;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+[popover] input:focus {
+    outline: none;
+    border-color: #F9900D;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(20, 110, 180, 0.1);
+}
+
+[popover] input::placeholder {
+    color: #6B7280;
+}
+
+[popover] input:required {
+    border-left: 3px solid #F9900D;
+}
+
+/* Input validation states */
+[popover] input:invalid:not(:focus):not(:placeholder-shown) {
+    border-color: #dc3545;
+}
+
+[popover] input:valid:not(:focus):not(:placeholder-shown) {
+    border-color: #FF9900;
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+
+/* Base button styling */
+[popover] button {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 10px;
+    margin-top: 10px;
+    font-family: inherit;
+}
+
+[popover] button:last-child {
+    margin-right: 0;
+}
+
+/* Primary buttons (submit, confirm actions) */
+[popover] button[type="submit"],
+[popover] button[id^="confirm_"],
+[popover] button[id*="create_account"],
+[popover] button[id*="sign_in"] {
+    background-color: #F9900D;
+    color: #FFFFFF;
+}
+
+[popover] button[type="submit"]:hover,
+[popover] button[id^="confirm_"]:hover,
+[popover] button[id*="create_account"]:hover,
+[popover] button[id*="sign_in"]:hover {
+    background-color: #e6890a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(249, 144, 13, 0.4);
+}
+
+/* Cancel/Secondary buttons */
+[popover] button[type="button"]:not([id^="confirm_"]):not([id*="create_account"]):not([id*="sign_in"]),
+[popover] button[popovertargetaction="hide"] {
+    background-color: #E5E7EB;
+    color: #323F5E;
+}
+
+[popover] button[type="button"]:not([id^="confirm_"]):not([id*="create_account"]):not([id*="sign_in"]):hover,
+[popover] button[popovertargetaction="hide"]:hover {
+    background-color: #D1D5DB;
+}
+
+[popover] button:active {
+    transform: translateY(0);
+}
+
+/* Disabled button state */
+[popover] button:disabled {
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+[popover] button:disabled:hover {
+    transform: none !important;
+    box-shadow: none !important;
+    background-color: inherit !important;
+}
+
+/* ============================================
+   FORM LAYOUT & SPACING
+   ============================================ */
+
+/* Spacing between form elements */
+[popover] form > * {
+    margin-bottom: 0;
+}
+
+[popover] form br + br {
+    display: block;
+    content: "";
+    margin-bottom: 5px;
+}
+
+/* Button container */
+[popover] form button {
+    margin-top: 20px;
+}
+
+/* ============================================
+   DARK MODE
+   ============================================ */
+
+.dark-mode [popover] {
+    background-color: #1a1a1a;
+    border: 2px solid #1a1a1a;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
+    color: #F2F2F2;
+}
+
+.dark-mode [popover]::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.dark-mode [popover] h1,
+.dark-mode [popover] h2 {
+    color: #F9900D;
+}
+
+/* Error messages - Dark Mode */
+.dark-mode [popover] p[id$="_error"],
+.dark-mode [popover] #error_message {
+    color: #ff6b6b;
+}
+
+/* Success messages - Dark Mode */
+.dark-mode [popover] .success-message {
+    color: #4caf50;
+    background-color: rgba(76, 175, 80, 0.2);
+    border-left: 4px solid #4caf50;
+}
+
+/* Form note styling - Dark Mode */
+.dark-mode [popover] .form-note,
+.dark-mode [popover] p:last-of-type:not([id]) {
+    color: #a0aec0;
+    background-color: #1a1a1a;
+    border-left: 3px solid #F9900D;
+}
+
+/* Form labels - Dark Mode */
+.dark-mode [popover] label,
+.dark-mode [popover] lable {
+    color: #F2F2F2;
+}
+
+/* Form inputs - Dark Mode */
+.dark-mode [popover] input[type="text"],
+.dark-mode [popover] input[type="email"],
+.dark-mode [popover] input[type="tel"],
+.dark-mode [popover] input[type="password"] {
+    border: 2px solid #146EB4;
+    background-color: #1a1a1a;
+    color: #F2F2F2;
+}
+
+.dark-mode [popover] input:focus {
+    border-color: #F9900D;
+    background-color: #000000;
+    box-shadow: 0 0 0 3px rgba(249, 144, 13, 0.2);
+}
+
+.dark-mode [popover] input::placeholder {
+    color: #6B7280;
+}
+
+.dark-mode [popover] input:required {
+    border-left: 3px solid #F9900D;
+}
+
+/* Input validation states - Dark Mode */
+.dark-mode [popover] input:invalid:not(:focus):not(:placeholder-shown) {
+    border-color: #ff6b6b;
+}
+
+.dark-mode [popover] input:valid:not(:focus):not(:placeholder-shown) {
+    border-color: #FF9900;
+}
+
+/* Primary buttons - Dark Mode */
+.dark-mode [popover] button[type="submit"],
+.dark-mode [popover] button[id^="confirm_"],
+.dark-mode [popover] button[id*="create_account"],
+.dark-mode [popover] button[id*="sign_in"] {
+    background-color: #F9900D;
+    color: #000000;
+}
+
+.dark-mode [popover] button[type="submit"]:hover,
+.dark-mode [popover] button[id^="confirm_"]:hover,
+.dark-mode [popover] button[id*="create_account"]:hover,
+.dark-mode [popover] button[id*="sign_in"]:hover {
+    background-color: #ff9f1a;
+    box-shadow: 0 4px 12px rgba(249, 144, 13, 0.5);
+}
+
+/* Cancel/Secondary buttons - Dark Mode */
+.dark-mode [popover] button[type="button"]:not([id^="confirm_"]):not([id*="create_account"]):not([id*="sign_in"]),
+.dark-mode [popover] button[popovertargetaction="hide"] {
+    background-color: #146EB4;
+    color: #F2F2F2;
+}
+
+.dark-mode [popover] button[type="button"]:not([id^="confirm_"]):not([id*="create_account"]):not([id*="sign_in"]):hover,
+.dark-mode [popover] button[popovertargetaction="hide"]:hover {
+    background-color: #1a8ad6;
+}
+
+/* Loading spinner - Dark Mode */
+.dark-mode [popover] button.loading::after {
+    border-color: #F2F2F2;
+    border-top-color: transparent;
+}
+
+/* Focus visible - Dark Mode */
+.dark-mode [popover] input:focus-visible,
+.dark-mode [popover] button:focus-visible {
+    outline: 2px solid #F9900D;
+    outline-offset: 2px;
+}
+
+/* ============================================
+   BUTTON LOADING & DISABLED STATES (OVERRIDE HOVERS)
+   ============================================ */
+
+/* Base disabled/loading state */
+[popover] button:disabled,
+[popover] button.loading {
+    cursor: not-allowed;
+    position: relative;
+}
+
+/* Prevent ALL hover effects on disabled/loading buttons */
+[popover] button:disabled:hover,
+[popover] button.loading:hover,
+[popover] button[type="submit"]:disabled:hover,
+[popover] button[type="submit"].loading:hover,
+[popover] button[id^="confirm_"]:disabled:hover,
+[popover] button[id^="confirm_"].loading:hover,
+[popover] button[id*="create_account"]:disabled:hover,
+[popover] button[id*="create_account"].loading:hover,
+[popover] button[id*="sign_in"]:disabled:hover,
+[popover] button[id*="sign_in"].loading:hover {
+    background-color: #F9900D !important;
+    color: #FFFFFF !important;
+    transform: none !important;
+    box-shadow: none !important;
+    opacity: 0.8;
+}
+
+/* Loading button specific styling */
+[popover] button.loading {
+    opacity: 0.9;
+    background-color: #F9900D !important;
+    color: #FFFFFF !important;
+}
+
+/* Dark mode disabled/loading buttons */
+.dark-mode [popover] button:disabled:hover,
+.dark-mode [popover] button.loading:hover,
+.dark-mode [popover] button[type="submit"]:disabled:hover,
+.dark-mode [popover] button[type="submit"].loading:hover,
+.dark-mode [popover] button[id^="confirm_"]:disabled:hover,
+.dark-mode [popover] button[id^="confirm_"].loading:hover,
+.dark-mode [popover] button[id*="create_account"]:disabled:hover,
+.dark-mode [popover] button[id*="create_account"].loading:hover,
+.dark-mode [popover] button[id*="sign_in"]:disabled:hover,
+.dark-mode [popover] button[id*="sign_in"].loading:hover {
+    background-color: #F9900D !important;
+    color: #000000 !important;
+    transform: none !important;
+    box-shadow: none !important;
+    opacity: 0.9;
+}
+
+.dark-mode [popover] button.loading {
+    opacity: 0.9;
+    background-color: #F9900D !important;
+    color: #000000 !important;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    [popover] {
+        padding: 20px;
+        max-width: 95%;
+    }
+
+    [popover] h1,
+    [popover] h2 {
+        font-size: 20px;
+    }
+
+    [popover] button {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    [popover] button:last-child {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    [popover] {
+        padding: 15px;
+    }
+
+    [popover] input[type="text"],
+    [popover] input[type="email"],
+    [popover] input[type="tel"],
+    [popover] input[type="password"] {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+    [popover] button {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    [popover] .form-note {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+/* Fade in animation for popups */
+@keyframes popoverFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+[popover]:popover-open {
+    animation: popoverFadeIn 0.2s ease-out;
+}
+
+/* Loading spinner for buttons (optional) */
+[popover] button.loading::after {
+    content: "";
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-left: 8px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+/* Focus visible for keyboard navigation */
+[popover] input:focus-visible,
+[popover] button:focus-visible {
+    outline: 2px solid #F9900D;
+    outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    [popover] {
+        border-width: 3px;
+    }
+
+    [popover] input {
+        border-width: 3px;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    [popover],
+    [popover] button,
+    [popover] input {
+        transition: none;
+        animation: none;
+    }
+}
+
+/* Fix for toasts appearing above popover backdrop */
+[popover] {
+    isolation: isolate;
+}
+
+#toast-container {
+    position: fixed !important;
+    top: 80px !important;
+    right: 20px !important;
+    z-index: 2147483647 !important; /* Maximum z-index value */
+    pointer-events: none !important;
+}
+
+[popover]:popover-open ~ #toast-container {
+    z-index: 2147483647 !important;
+}

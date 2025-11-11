@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles/home.css">
+        <link rel="stylesheet" href="styles/navbar.css">
+        <link rel="stylesheet" href="styles/settings_changer.css">
+        <link rel="stylesheet" href="styles/form.css">
+        <link rel="stylesheet" href="styles/global.css">
+        <link rel="stylesheet" href="styles/chatbot.css">
+        <link rel="stylesheet" href="styles/variables.css">
+        <!-- Font Awesome for icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- Chart.js import-->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js"></script>
+        <title>T-Levels Bridge | Discover Amazon T-Level Placement Opportunities</title>
+    </head>
+    <body>
+
+    
+        <!--page navigation-->
+        <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"> 
+                <img class="logo-light" height="70px" src="../assets/logo-light.png" alt="T-Levels Bridge Logo">
+                <img class="logo-dark" height="67px" src="../assets/logo-dark.png" alt="T-Levels Bridge Logo">
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-dropdown">
+                    <a class="nav-link active" id="home_nav" href="index.html">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#hero" class="dropdown-link">Overview</a></li>
+                        <li><a href="#stats" class="dropdown-link">2024 Results</a></li>
+                        <li><a href="#features" class="dropdown-link">Why T-Levels?</a></li>
+                        <li><a href="#what-are-tlevels" class="dropdown-link">What Are T-Levels?</a></li>
+                        <li><a href="#success-stories" class="dropdown-link">Success Stories</a></li>
+                    </ul>
+                </li>
+                <li><a class="nav-link" id="resource_nav" href="pages/resources.html">Resources</a></li>
+                <!-- <li><a class="nav-link" id="chatbot_nav" href="pages/chatbot.html">Chat Bot</a></li> -->
+                <li><a class="nav-link" id="settings_nav" href="pages/options_settings.html">Settings</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" title="Toggles light & dark" aria-label="auto" aria-live="polite">
+                    <svg class="sun-and-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+                        <mask class="moon" id="moon-mask">
+                        <rect x="0" y="0" width="100%" height="100%" fill="white" />
+                        <circle cx="24" cy="10" r="6" fill="black" />
+                        </mask>
+                        <circle class="sun" cx="12" cy="12" r="6" mask="url(#moon-mask)" fill="currentColor" />
+                        <g class="sun-beams" stroke="currentColor">
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </g>
+                    </svg>
+                    </button>
+                </li>
+                <li><a class="sign-in-btn" id="sign_in_nav">Sign In</a></li>
+                <li><a class="sign-in-btn" id="profile_nav" href="pages/accounts_settings.html">Profile</a></li>
+            </ul>  
+        </div>
+        </nav>
+
+    
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Launch Your Career with T&#8209;Levels at Amazon</h1>
+                    <p class="hero-description">
+                        Explore industry placements with one of the world's leading tech companies<br>
+                        Access comprehensive resources to excel in your T&#8209;Level studies<br>
+                        Turn your technical qualification into a rewarding career pathway
+                    </p>
+                    <!-- <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="window.location.href='pages/resources.html'">Explore Placement Info</button>
+                        <button class="btn btn-secondary" onclick="window.location.href='pages/chatbot.html'">Ask About T&#8209;Levels</button>
+                    </div> -->
+                </div>
+                <div class="hero-image">
+                        <img class="home-img" src="../assets/home/t-level-cohort.png" alt="T-Level students at Amazon">
+                </div>
+            </div>
+        </div>
+    </section>  
+
+    
+    <!-- STATS SECTION -->
+<section class="stats" id="stats">
+    <div class="container">
+        <h2 class="section-title stats-title">2024 Amazon T-Level Placement Results</h2>
+        <p class="stats-subtitle">Proven success from students who completed their industry placement at Amazon</p>
+        <div class="stats-grid">
+            <div class="stat-box">
+                <h3 class="stat-number">25</h3>
+                <p class="stat-label">Placement Students</p>
+            </div>
+            <div class="stat-box">
+                <h3 class="stat-number">100%</h3>
+                <p class="stat-label">Applied for Apprenticeships</p>
+            </div>
+            <div class="stat-box">
+                <h3 class="stat-number">57%</h3>
+                <p class="stat-label">Received Offers</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+    <!-- FEATURES SECTION -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose T&#8209;Levels with Amazon?</h2>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">Industry-Recognized Qualification</h3>
+                        <p class="feature-description">T-Levels are equivalent to 3 A-Levels and recognized by top employers and universities. Gain practical skills alongside theoretical knowledge, preparing you for immediate employment or further education.</p>
+                    </div>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">Real Experience at Amazon</h3>
+                        <p class="feature-description">Complete your 45-day industry placement at Amazon, working alongside professionals on real projects. Gain invaluable insights into the tech industry and build connections that can shape your future career.</p>
+                    </div>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">Direct Career Pathway</h3>
+                        <p class="feature-description">T-Level placements at Amazon often lead to apprenticeship and degree apprenticeship opportunities. Our 2024 cohort saw 57% receive offers, demonstrating the value employers place on T-Level experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- QUICK ACCESS SECTION -->
+    <section class="quick-access" id="quick-access">
+        <div class="container">
+            <h2 class="section-title">Learn More About Your Opportunities</h2>
+            <div class="quick-access-grid">
+                <div class="access-box" id="resources">
+                    <div class="access-icon">
+                        <i class="fas fa-folder-open"></i>
+                    </div>
+                    <h3 class="access-title">T&#8209;Level Resources</h3>
+                    <p class="access-description">Find everything you need to succeed in your T-Level studies and prepare for your Amazon placement. From study guides to application tips, access materials that helped previous students secure their positions.</p>
+                    <a id="quick-access-a" href="./pages/resources.html" style="text-decoration: none;">
+                        <button class="btn btn-outline">View Resources</button>
+                    </a>
+                </div>
+                <div class="access-box" id="chatbot">
+                    <div class="access-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="access-title">Have Questions?</h3>
+                    <p class="access-description">Get instant answers about T-Levels, Amazon placements, application processes, and career opportunities. Our AI assistant provides information based on real student experiences and official T-Level guidance.</p>
+                    <a id="quick-access-a" href="./pages/chatbot.html" style="text-decoration: none;">
+                        <button class="btn btn-outline">Ask Questions</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- CONTENT SECTION WITH ANIMATED DONUT CHARTS -->
+<section class="content-section" id="what-are-tlevels">
+    <div class="container">
+        <div class="content-wrapper-charts">
+            <div class="charts-container">
+                <div class="chart-item">
+                    <h3 class="chart-title">A-LEVELS</h3>
+                    <div class="chart-canvas-wrapper">
+                        <canvas id="aLevelsChart"></canvas>
+                        <div class="chart-center-text">
+                            <span class="chart-percentage">100%</span>
+                        </div>
+                    </div>
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background-color: #146EB4;"></span>
+                            <span class="legend-text">Classroom-based learning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-item">
+                    <h3 class="chart-title">T-LEVELS</h3>
+                    <div class="chart-canvas-wrapper">
+                        <canvas id="tLevelsChart"></canvas>
+                        <div class="chart-center-text">
+                            <span class="chart-percentage">80/20</span>
+                        </div>
+                    </div>
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background-color: #146EB4;"></span>
+                            <span class="legend-text">Classroom-based learning (80%)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background-color: #F9900D;"></span>
+                            <span class="legend-text">Work experience (20%)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-item">
+                    <h3 class="chart-title">APPRENTICESHIPS</h3>
+                    <div class="chart-canvas-wrapper">
+                        <canvas id="apprenticeshipsChart"></canvas>
+                        <div class="chart-center-text">
+                            <span class="chart-percentage">20/80</span>
+                        </div>
+                    </div>
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background-color: #146EB4;"></span>
+                            <span class="legend-text">Classroom-based learning (20%)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background-color: #F9900D;"></span>
+                            <span class="legend-text">Work experience (80%)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-text">
+                <h2 class="content-title">What Are T&#8209;Levels?</h2>
+                <p class="content-paragraph">
+                    T-Levels are technical qualifications designed to give students aged 16-19 the skills and knowledge needed to succeed in their chosen career or continue their studies. 
+                    With a focus on practical skills and industry placements, T-Levels bridge the gap between education and employment.
+                </p>
+                <ul class="content-list">
+                    <li>2-year courses equivalent to 3 A-Levels</li>
+                    <li>Industry placements lasting a minimum of 315 hours (approximately 45 days)</li>
+                    <li>Recognized by employers and universities nationwide</li>
+                    <li>Direct pathways to apprenticeships and degree programs</li>
+                    <li>Real-world experience with leading companies like Amazon</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="success-stories">
+        <div class="container">
+            <h2 class="section-title">From T&#8209;Level Student to Amazon Employee</h2>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">Click on a card to read their full journey</p>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 - Shaun Anie -->
+                <div class="testimonial-box" data-testimonial="1">
+                    <div class="testimonial-preview">
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="../assets/testimonials/shaun-anie.png" alt="Shaun">
+                            </div>
+                            <div class="author-info">
+                                <h4 class="author-name">Shaun</h4>
+                                <p class="author-role">Project Manager</p>
+                                <p class="author-company">Amazon UK Apprenticeship Team</p>
+                            </div>
+                        </div>
+                        <button class="read-more-btn">Read More <i class="fas fa-chevron-down"></i></button>
+                    </div>
+                    <div class="testimonial-full">
+                        <p class="testimonial-text">
+                            "My name is Shaun, and I completed a Digital Production Design and Development T-Level in May 2025, leading to my current role as project manager in the UK Apprenticeship Team. I chose the T-Level for its placement component, which gave me a transformative 9-week experience at Amazon where I learned to be an Amazonian in a fast-paced environment."
+                        </p>
+                        <button class="read-less-btn">Show Less <i class="fas fa-chevron-up"></i></button>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 - Flo Busfield -->
+                <div class="testimonial-box" data-testimonial="2">
+                    <div class="testimonial-preview">
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img id="flo-busfield-img" src="../assets/testimonials/flo-busfield.png" alt="Flo">
+                            </div>
+                            <div class="author-info">
+                                <h4 class="author-name">Flo</h4>
+                                <p class="author-role">UX Designer</p>
+                                <p class="author-company">GOEX</p>
+                            </div>
+                        </div>
+                        <button class="read-more-btn">Read More <i class="fas fa-chevron-down"></i></button>
+                    </div>
+                    <div class="testimonial-full">
+                        <p class="testimonial-text">
+                            "My T Level placement was an incredible experience that allowed me to apply what I learned in a real work environment. It gave me the skills, confidence, and direction I needed to achieve my goal of securing an apprenticeship."
+                        </p>
+                        <button class="read-less-btn">Show Less <i class="fas fa-chevron-up"></i></button>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 - Skyla McKay -->
+                <div class="testimonial-box" data-testimonial="3">
+                    <div class="testimonial-preview">
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="../assets/testimonials/skyla-mckay.png" alt="Skyla">
+                            </div>
+                            <div class="author-info">
+                                <h4 class="author-name">Skyla</h4>
+                                <p class="author-role">Software Development Engineer</p>
+                                <p class="author-company">Selection Contribution Pltfrm</p>
+                            </div>
+                        </div>
+                        <button class="read-more-btn">Read More <i class="fas fa-chevron-down"></i></button>
+                    </div>
+                    <div class="testimonial-full">
+                        <p class="testimonial-text">
+                            "I really enjoyed my Amazon placement where I gained valuable technical and soft skills that helped with my OSP exam and future career. The networking opportunities with experienced professionals showed me Amazon's potential, and these connections helped me apply for an SDE Apprentice role - the experience confirmed this is exactly where I want to be."
+                        </p>
+                        <button class="read-less-btn">Show Less <i class="fas fa-chevron-up"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- CTA SECTION -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-wrapper">
+                <div class="cta-content">
+                    <h2 class="cta-title">Register Your Expression of Interest for Amazon T-Level Placements</h2>
+                    <p class="cta-text">
+                        Discover how T-Levels can transform your future<br>
+                        Learn about Amazon placement opportunities<br>
+                        Access resources to help you succeed every step of the way
+                    </p>
+                    <a target="_blank"  href="https://amazoninteu.qualtrics.com/jfe/form/SV_835SvtEpU91wOxM"><button class="btn btn-primary">Register Interest</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- <div class="footer-column">
+                    <h3 class="footer-title">Contact Information</h3>
+                    <ul class="footer-list">
+                        <li><i class="fas fa-envelope"></i> support@tlevelsbridge.com</li>
+                        <li><i class="fas fa-phone"></i> +44 (0) 800 123 4567</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-5PM GMT</li>
+                    </ul>
+                </div> -->
+                <div class="footer-column">
+                    <h3 class="footer-title">About This Platform</h3>
+                    <p class="footer-text">
+                        Your resource hub for T-Level education and Amazon placement opportunities. 
+                        We provide information, guidance, and support to help students succeed in their T-Level journey and secure industry placements.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/resources.html">Resources</a></li>
+                        <li><a href="pages/chatbot.html">AI Assistant</a></li>
+                        <li><a href="pages/options_settings.html">Settings</a></li>
+                    </ul>
+                </div>
+                <!-- <div class="footer-column">
+                    <h3 class="footer-title">T-Level Info</h3>
+                    <ul class="footer-links">
+                        <li><a href="#t-levels">About T-Levels</a></li>
+                        <li><a href="#placements">Amazon Placements</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#support">Get Support</a></li>
+                    </ul>
+                </div> -->
+                <!-- <div class="footer-column">
+                    <h3 class="footer-title">Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#cookies">Cookie Policy</a></li>
+                        <li><a href="#accessibility">Accessibility</a></li>
+                    </ul>
+                </div> -->
+                <!-- <div class="footer-column">
+                    <h3 class="footer-title">Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="#linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                        <li><a href="#twitter"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#youtube"><i class="fab fa-youtube"></i> YouTube</a></li>
+                        <li><a href="#instagram"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    </ul>
+                </div> -->
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 T-Levels Bridge. Supporting T-Level students | Partnered with Amazon</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Widget trigger button -->
+    <button class="widget-trigger" id="widgetTrigger">
+        <img src="../assets/peccy.png" alt="Chat">
+    </button>
+
+    <!-- Chatbot widget -->
+    <div class="chatbot-widget" id="chatbotWidget">
+        <!-- Widget header -->
+        <div class="widget-header">
+            <div class="widget-title">
+                <img class="widget-logo" src="../assets/peccy.png" alt="">
+                Peccy
+            </div>
+            <button class="close-btn" id="closeWidget">&times;</button>
+        </div>
+
+        <!-- Message container -->
+        <div id="messageContainer">
+            <!-- Messages will be populated by your existing JavaScript -->
+        </div>
+
+        <!-- Input footer -->
+        <div id="footer">
+            <input type="text" id="enterquestion" placeholder="Ask me anything about T-Levels...">
+            <button id="textoutput" type="button">
+                ➤
+            </button>
+        </div>
+    </div>
+
+        <!--sign in popup-->
+        <div id="sign_in_container"></div>
+        <!--create account popup-->
+        <div id="create_acc_container"></div>
+
+
+    <script>
+        // Widget functionality
+        const widgetTrigger = document.getElementById('widgetTrigger');
+        const chatbotWidget = document.getElementById('chatbotWidget');
+        const closeWidget = document.getElementById('closeWidget');
+        const enterQuestion = document.getElementById('enterquestion');
+
+        // Open widget
+        widgetTrigger.addEventListener('click', () => {
+            chatbotWidget.classList.add('open');
+            widgetTrigger.style.display = 'none';
+            enterQuestion.focus();
+        });
+
+        // Close widget
+        closeWidget.addEventListener('click', () => {
+            chatbotWidget.classList.remove('open');
+            widgetTrigger.style.display = 'flex';
+        });
+
+        // Close widget with Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && chatbotWidget.classList.contains('open')) {
+                closeWidget.click();
+            }
+        });
+
+        // Send button click - this will use your existing displaytext() function
+        document.getElementById('textoutput').addEventListener('click', () => {
+            if (typeof displaytext === 'function') {
+                displaytext();
+            }
+        });
+    </script>
+
+    </body>
+
+    <script src="scripts/chatbot.js"></script>
+    <script src="scripts/smooth-scroll.js"></script>
+    <script src="scripts/donut_charts.js"></script>
+    <script src="scripts/theme_toggle.js"></script>
+    <script src="scripts/testimonials.js"></script>
+    <script src="scripts/screen_reader.js"></script>
+    <script src="scripts/create_acc_popup.js"></script>
+    <script src="scripts/sign_in_popup.js"></script>
+    <script src="scripts/settings_changer.js"></script>
+    <script src="scripts/home.js"></script>
+    <script src="scripts/toast.js"></script>
+    <script src="scripts/scroll-to-top.js"></script>
+    <script src="scripts/keyboard-shortcuts.js"></script>
+</html>

@@ -1,0 +1,371 @@
+/* ============================================
+   GLOBAL CSS FILE
+   Use this file for any global css styles
+   ============================================ */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+}
+
+/* ============================================
+   SCROLL TO TOP BUTTON - MATCHING CHATBOT STYLE
+   ============================================ */
+
+.scroll-to-top {
+    position: fixed;
+    bottom: 20px;  /* CHANGED - Match chatbot exactly (was 30px) */
+    right: 90px;
+    width: 60px;
+    height: 60px;
+    background-color: #fca136;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(252, 161, 54, 0.3);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px) scale(0.8);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease, visibility 0.3s ease, right 0.3s ease; /* ADDED 'right' for slide animation */
+    z-index: 1002;
+    line-height: 1;
+    padding: 0;
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+.scroll-to-top:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 16px rgba(252, 161, 54, 0.4);
+}
+
+.scroll-to-top:active {
+    transform: scale(1.05);
+}
+
+/* Appear animation */
+.scroll-to-top.visible {
+    animation: scrollBtnAppear 0.5s ease-out;
+}
+
+@keyframes scrollBtnAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Dark mode styling */
+.dark-mode .scroll-to-top {
+    background-color: #fca136;
+    box-shadow: 0 4px 12px rgba(252, 161, 54, 0.4);
+}
+
+.dark-mode .scroll-to-top:hover {
+    box-shadow: 0 6px 16px rgba(252, 161, 54, 0.5);
+}
+
+/* Desktop - when chatbot widget OPENS, move further left WITH ANIMATION */
+.chatbot-widget.open ~ .scroll-to-top {
+    right: 440px;  /* Slides left smoothly now! */
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .scroll-to-top {
+        bottom: 20px;  /* CHANGED - Match chatbot (was 30px) */
+        right: 90px;
+        width: 60px;
+        height: 60px;
+        font-size: 20px;
+    }
+    
+    .chatbot-widget.open ~ .scroll-to-top {
+        right: 90px;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+    .scroll-to-top {
+        bottom: 20px;  /* CHANGED - Match chatbot (was 30px) */
+        right: 80px;
+        width: 50px;
+        height: 50px;
+        font-size: 18px;
+    }
+    
+    .chatbot-widget.open ~ .scroll-to-top {
+        right: 80px;
+    }
+}
+
+/* Accessibility - Focus state */
+.scroll-to-top:focus {
+    outline: 3px solid #146EB4;
+    outline-offset: 3px;
+}
+
+.scroll-to-top:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .scroll-to-top {
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+        animation: none !important;
+    }
+    
+    .scroll-to-top:hover {
+        transform: none;
+    }
+}
+
+/* ============================================
+   KEYBOARD SHORTCUTS MODAL
+   ============================================ */
+
+.shortcuts-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+    z-index: 100000;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.shortcuts-modal.active {
+    display: flex;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.shortcuts-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.dark-mode .shortcuts-content {
+    background: #232F3E;
+    color: #F2F2F2;
+}
+
+.shortcuts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.dark-mode .shortcuts-header {
+    border-bottom-color: #146EB4;
+}
+
+.shortcuts-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #146EB4;
+    margin: 0;
+}
+
+.shortcuts-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #6B7280;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.shortcuts-close:hover {
+    background: #F2F2F2;
+    color: #000;
+}
+
+.dark-mode .shortcuts-close {
+    color: #a0aec0;
+}
+
+.dark-mode .shortcuts-close:hover {
+    background: #146EB4;
+    color: #F2F2F2;
+}
+
+.shortcuts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.shortcut-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dark-mode .shortcut-item {
+    border-bottom-color: #3a3a3a;
+}
+
+.shortcut-item:last-child {
+    border-bottom: none;
+}
+
+.shortcut-desc {
+    color: #323F5E;
+    font-size: 0.95rem;
+}
+
+.dark-mode .shortcut-desc {
+    color: #F2F2F2;
+}
+
+.shortcut-key {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    background: #F2F2F2;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-family: 'Monaco', 'Courier New', monospace;
+    font-size: 13px;
+    font-weight: 600;
+    color: #323F5E;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dark-mode .shortcut-key {
+    background: #1a1a1a;
+    border-color: #3a3a3a;
+    color: #F2F2F2;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.shortcuts-footer {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e0e0e0;
+    text-align: center;
+    color: #6B7280;
+    font-size: 0.875rem;
+}
+
+.dark-mode .shortcuts-footer {
+    border-top-color: #3a3a3a;
+    color: #a0aec0;
+}
+
+.shortcuts-footer strong {
+    color: #146EB4;
+    font-weight: 700;
+}
+
+/* Scrollbar for modal */
+.shortcuts-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.shortcuts-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.dark-mode .shortcuts-content::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+.shortcuts-content::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.dark-mode .shortcuts-content::-webkit-scrollbar-thumb {
+    background: #3a3a3a;
+}
+
+.shortcuts-content::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .shortcuts-content {
+        padding: 1.5rem;
+        max-width: 95%;
+    }
+    
+    .shortcuts-title {
+        font-size: 1.25rem;
+    }
+    
+    .shortcut-item {
+        padding: 0.75rem 0;
+    }
+    
+    .shortcut-desc {
+        font-size: 0.875rem;
+    }
+    
+    .shortcut-key {
+        padding: 4px 8px;
+        font-size: 12px;
+    }
+}

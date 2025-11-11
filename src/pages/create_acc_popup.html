@@ -1,0 +1,66 @@
+<div id="create_acc_popup" popover>
+    <h2>Create Account</h2>
+    
+    <!-- Error message display -->
+    <p id="error_message" style="color: red;"></p>
+    
+    <form id="create_acc_form">
+        <label for="email">Email</label>
+        <input 
+            type="email" 
+            name="email" 
+            id="create_acc_email" 
+            required
+            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+            title="Please enter a valid email address"
+            placeholder="example@email.com">
+        <br><br>
+
+        <label for="username">Username (Optional)</label>
+        <input 
+            type="text" 
+            name="username" 
+            id="create_acc_name"
+            minlength="3"
+            maxlength="50"
+            placeholder="Username">
+        <br><br>
+        
+        <label for="phone_number">Phone Number (Optional)</label>
+        <input 
+            type="tel" 
+            name="phone_number" 
+            id="create_acc_number" 
+            pattern="[\+]?[0-9]{10,15}"
+            title="Please enter a valid phone number (10-15 digits, can start with +)"
+            placeholder="+1234567890">
+        <br><br>
+
+        <label for="password">Password</label>
+        <input 
+            type="password" 
+            name="password" 
+            id="create_acc_pass" 
+            required
+            minlength="8"
+            title="Password must be at least 8 characters long"
+            placeholder="Min. 8 characters">
+        <br><br>
+
+        <label for="confirm_password">Confirm Password</label>
+        <input 
+            type="password" 
+            name="confirm_password" 
+            id="pass_confirm" 
+            required
+            minlength="8"
+            title="Please confirm your password"
+            placeholder="Confirm password">
+        <br><br>
+
+        <button type="submit" id="create_account_button">Create Account</button>
+        <button type="button" popovertarget="create_acc_popup" popovertargetaction="hide">Cancel</button>
+    </form>
+    
+    <p class="form-note">Note: If username not provided, it will use email prefix (e.g., "john" from "john@example.com")</p>
+</div>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../styles/variables.css">
+        <link rel="stylesheet" href="../styles/navbar.css">
+        <link rel="stylesheet" href="../styles/settings_changer.css">
+        <link rel="stylesheet" href="../styles/form.css">
+        <link rel="stylesheet" href="../styles/global.css">
+        <link rel="stylesheet" href="../styles/resources.css">
+        <link rel="stylesheet" href="../styles/chatbot.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>T-Levels Bridge | Discover Amazon T-Level Placement Opportunities</title>
+    </head>
+    <body>
+
+        <!--page navigation-->
+        <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"> 
+                <img class="logo-light" height="70px" src="../../assets/logo-light.png" alt="T-Levels Bridge Logo">
+                <img class="logo-dark" height="67px" src="../../assets/logo-dark.png" alt="T-Levels Bridge Logo">
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-dropdown">
+                    <a class="nav-link" id="home_nav" href="../index.html">
+                        Home <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../index.html#hero" class="dropdown-link">Overview</a></li>
+                        <li><a href="../index.html#stats" class="dropdown-link">2024 Results</a></li>
+                        <li><a href="../index.html#features" class="dropdown-link">Why T-Levels?</a></li>
+                        <li><a href="../index.html#what-are-tlevels" class="dropdown-link">What Are T-Levels?</a></li>
+                        <li><a href="../index.html#success-stories" class="dropdown-link">Success Stories</a></li>
+                    </ul>
+                </li>
+                <li><a class="nav-link active" id="resource_nav" href="resources.html">Resources</a></li>
+                <!-- <li><a class="nav-link" id="chatbot_nav" href="chatbot.html">Chat Bot</a></li> -->
+                <li><a class="nav-link" id="settings_nav" href="options_settings.html">Settings</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" title="Toggles light & dark" aria-label="auto" aria-live="polite">
+                    <svg class="sun-and-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+                        <mask class="moon" id="moon-mask">
+                        <rect x="0" y="0" width="100%" height="100%" fill="white" />
+                        <circle cx="24" cy="10" r="6" fill="black" />
+                        </mask>
+                        <circle class="sun" cx="12" cy="12" r="6" mask="url(#moon-mask)" fill="currentColor" />
+                        <g class="sun-beams" stroke="currentColor">
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </g>
+                    </svg>
+                    </button>
+                </li>
+                <li><a class="sign-in-btn" id="sign_in_nav">Sign In</a></li>
+                <li><a class="sign-in-btn" id="profile_nav" href="accounts_settings.html">Profile</a></li>
+            </ul>  
+        </div>
+        </nav> 
+
+        <!--search bar-->
+         <section class="search-section">
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-bar" placeholder="Search resources...">
+                <button id="clearSearch" class="clear-btn">×</button>
+                <button popovertarget="filter_popup" class="filters-btn">Filters</button>
+            </div>
+            <div id="resultsCount" class="results-count"></div>
+        </section>
+
+        <!--filter popup-->
+        <div id="filter_popup" popover>
+            <h1>Filters</h1>
+            <!--exam filter-->
+            <details>
+            <summary>Exam</summary>
+            <ul class="exam-checkbox">
+                <li><label><input type="checkbox" id="core_paper1" name="core_paper1" value="Core Paper 1">Core Paper 1</label></li>
+                <li><label><input type="checkbox" id="core_paper2" name="core_paper2" value="Core Paper 2">Core Paper 2</label></li>
+                <li><label><input type="checkbox" id="esp" name="esp" value="ESP">ESP</label></li>
+                <li><label><input type="checkbox" id="osp" name="osp" value="OSP">OSP</label></li>
+            </ul>
+            </details>
+            <!--type filter-->
+            <details>
+            <summary>Type</summary>
+            <ul class="type-checkbox">
+                <li><label><input type="checkbox" id="project" name="project" value="Project">Project</label></li>
+                <li><label><input type="checkbox" id="notes" name="notes" value="Notes">Notes</label></li>
+                <li><label><input type="checkbox" id="mark_scheme" name="Mark Scheme" value="mark_scheme">Mark Scheme</label></li>
+                <li><label><input type="checkbox" id="placement" name="placement" value="Placement">Placement</label></li>
+            </ul>
+            </details>
+            <label for="tags">Tags (Seperate with commas ",")</label>
+            <input type="text" id="tags">
+            <br>
+            <button id="applyFilters" class="apply-filters-btn">Apply Filters</button>
+            <button id="clearFilters" class="clear-filters-btn">Clear Filters</button>
+        </div>
+
+
+
+        <!--pdf viewer-->
+        <div id="pdf_container">
+            <h2>Available PDFs</h2>
+        </div>
+        <div id="pdf_viewer">
+            <ul id="button_store"></ul>
+            <embed class="pdf-popup" id="default_pdf" src="" type="application/pdf"></embed>
+        </div>
+
+
+        <!--sign in popup-->
+        <div id="sign_in_container"></div>
+        <!--create account popup-->
+        <div id="create_acc_container"></div>
+
+        <!-- Widget trigger button -->
+    <button class="widget-trigger" id="widgetTrigger">
+        <img src="../../assets/peccy.png" alt="Chat">
+    </button>
+
+    <!-- Chatbot widget -->
+    <div class="chatbot-widget" id="chatbotWidget">
+        <!-- Widget header -->
+        <div class="widget-header">
+            <div class="widget-title">
+                <img class="widget-logo" src="../../assets/peccy.png" alt="">
+                Peccy
+            </div>
+            <button class="close-btn" id="closeWidget">&times;</button>
+        </div>
+
+        <!-- Message container -->
+        <div id="messageContainer">
+            <!-- Messages will be populated by your existing JavaScript -->
+        </div>
+
+        <!-- Input footer -->
+        <div id="footer">
+            <input type="text" id="enterquestion" placeholder="Ask me anything about T-Levels...">
+            <button id="textoutput" type="button">
+                ➤
+            </button>
+        </div>
+    </div>
+
+        <!--sign in popup-->
+        <div id="sign_in_container"></div>
+        <!--create account popup-->
+        <div id="create_acc_container"></div>
+
+
+    <script>
+        // Widget functionality
+        const widgetTrigger = document.getElementById('widgetTrigger');
+        const chatbotWidget = document.getElementById('chatbotWidget');
+        const closeWidget = document.getElementById('closeWidget');
+        const enterQuestion = document.getElementById('enterquestion');
+
+        // Open widget
+        widgetTrigger.addEventListener('click', () => {
+            chatbotWidget.classList.add('open');
+            widgetTrigger.style.display = 'none';
+            enterQuestion.focus();
+        });
+
+        // Close widget
+        closeWidget.addEventListener('click', () => {
+            chatbotWidget.classList.remove('open');
+            widgetTrigger.style.display = 'flex';
+        });
+
+        // Close widget with Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && chatbotWidget.classList.contains('open')) {
+                closeWidget.click();
+            }
+        });
+
+        // Send button click - this will use your existing displaytext() function
+        document.getElementById('textoutput').addEventListener('click', () => {
+            if (typeof displaytext === 'function') {
+                displaytext();
+            }
+        });
+    </script>
+
+    <script src="../scripts/chatbot.js"></script>
+    <script src="../scripts/smooth-scroll.js" ></script>
+    <script src="../scripts/theme_toggle.js"></script>
+    <script src="../scripts/screen_reader.js"></script>
+    <script src="../scripts/create_acc_popup.js"></script>
+    <script src="../scripts/sign_in_popup.js"></script>
+    <script src="../scripts/resources.js"></script>
+    <script src="../scripts/settings_changer.js"></script>
+    <script src="../scripts/toast.js"></script>
+    <script src="../scripts/scroll-to-top.js"></script>
+    <script src="../scripts/keyboard-shortcuts.js"></script>
+    </body>
+</html>

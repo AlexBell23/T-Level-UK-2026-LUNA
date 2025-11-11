@@ -1,0 +1,489 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffffff;
+    color: #2b2b2b;
+    padding-bottom: 70px;
+}
+
+.dark-mode body {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.font-size-selector-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.font-size-selector {
+    width: 90%;
+    max-width: 200px;
+    padding: 10px;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.font-size-selector:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+.font-size-selector:hover {
+    border-color: #007bff;
+}
+
+.content {
+    max-width: 800px;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+}
+
+/* Font size classes */
+body.font-small {
+    font-size: 14px;
+}
+
+body.font-small h1 {
+    font-size: 24px;
+}
+
+body.font-small h2 {
+    font-size: 20px;
+}
+
+body.font-small h3 {
+    font-size: 18px;
+}
+
+body.font-medium {
+    font-size: 16px;
+}
+
+body.font-medium h1 {
+    font-size: 32px;
+}
+
+body.font-medium h2 {
+    font-size: 24px;
+}
+
+body.font-medium h3 {
+    font-size: 20px;
+}
+
+body.font-large {
+    font-size: 18px;
+}
+
+body.font-large h1 {
+    font-size: 40px;
+}
+
+body.font-large h2 {
+    font-size: 28px;
+}
+
+body.font-large h3 {
+    font-size: 24px;
+}
+
+.font-size-selector-container,
+.font-size-selector-container * {
+    font-size: 16px;
+}
+
+/* Content styling */
+.content h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.content p {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.content ul {
+    margin-bottom: 15px;
+}
+
+.content li {
+    margin-bottom: 5px;
+    color: #666;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .font-size-selector {
+        max-width: 100%;
+    }
+}
+
+/* ============================================
+   T-LEVEL HUB STYLES - LIGHT MODE (DEFAULT)
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #ffffff;
+    color: #232f3e;
+    transition: all 0.3s ease;
+    line-height: 1.6;
+}
+
+.font-size-selector-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #F2F2F2;
+    border-radius: 12px;
+    border: 2px solid #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.font-size-selector-container label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #232f3e;
+    font-size: 16px;
+}
+
+.font-size-selector {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #232f3e;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.font-size-selector:focus {
+    outline: none;
+    border-color: #232f3e;
+    box-shadow: 0 0 0 3px rgba(20, 110, 180, 0.2);
+}
+
+.font-size-selector:hover {
+    border-color: #232f3e;
+}
+
+/* Screen Reader Controls */
+#screen-reader-controls {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #F2F2F2;
+    border-radius: 12px;
+    border: 2px solid #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#screen-reader-controls label {
+    display: block;
+    margin: 15px 0 8px 0;
+    font-weight: bold;
+    color: #232f3e;
+    font-size: 16px;
+}
+
+#toggle-reader {
+    background-color: #232f3e;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 20px;
+}
+
+#toggle-reader:hover {
+    background-color: #F9900D;
+    transform: scale(1.05);
+}
+
+#speed-control {
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    background: #e0e0e0;
+    outline: none;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#speed-control::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #232f3e;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#speed-control::-webkit-slider-thumb:hover {
+    background: #F9900D;
+    transform: scale(1.2);
+}
+
+#voice-select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #232f3e;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 8px;
+}
+
+#voice-select:focus {
+    outline: none;
+    border-color: #232f3e;
+    box-shadow: 0 0 0 3px rgba(20, 110, 180, 0.2);
+}
+
+label[for="screen_reader"] {
+    display: block;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    background-color: #F2F2F2;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #232f3e;
+    text-align: center;
+    border: 2px solid #e0e0e0;
+}
+
+/* ============================================
+   DARK MODE
+   ============================================ */
+
+.dark-mode body {
+    background-color: #000000;
+    color: #F2F2F2;
+}
+
+.dark-mode .logo-light {
+    display: none;
+}
+
+.dark-mode .logo-dark {
+    display: block;
+}
+
+.dark-mode .nav-link {
+    color: #F2F2F2;
+}
+
+.dark-mode .nav-link:hover {
+    background-color: #232f3e;
+    color: #F2F2F2;
+}
+
+.dark-mode .nav-link.active {
+    background-color: #F9900D;
+    color: #000000;
+}
+
+.dark-mode .sign-in-btn {
+    background-color: #232f3e;
+    color: #F2F2F2;
+    border-color: #232f3e;
+}
+
+.dark-mode .sign-in-btn:hover {
+    background-color: #F9900D;
+    color: #000000;
+    border-color: #F9900D;
+}
+
+.dark-mode .theme-toggle {
+    color: #F2F2F2;
+}
+
+.dark-mode .theme-toggle:hover {
+    background-color: #232f3e;
+    color: #F2F2F2;
+}
+
+.dark-mode .setting-nav-link {
+    color: #F2F2F2;
+}
+
+.dark-mode .setting-nav-link:hover {
+    background-color: #F9900D;
+    color: #000000;
+}
+
+.dark-mode .setting-nav-link.active {
+    background-color: #F9900D;
+    color: #000000;
+}
+
+.dark-mode .font-size-selector-container {
+    background-color: #232f3e;
+    border-color: #232f3e;
+}
+
+.dark-mode .font-size-selector-container label {
+    color: #F2F2F2;
+}
+
+.dark-mode .font-size-selector {
+    background-color: #000000;
+    color: #F2F2F2;
+    border-color: #232f3e;
+}
+
+.dark-mode .font-size-selector:focus {
+    border-color: #232f3e;
+    box-shadow: 0 0 0 3px rgba(20, 110, 180, 0.3);
+}
+
+.dark-mode .font-size-selector:hover {
+    border-color: #232f3e;
+}
+
+.dark-mode #screen-reader-controls {
+    background-color: #232f3e;
+    border-color: #232f3e;
+}
+
+.dark-mode #screen-reader-controls label {
+    color: #F2F2F2;
+}
+
+.dark-mode #toggle-reader {
+    background-color: #146eb4;
+    color: #F2F2F2;
+}
+
+.dark-mode #toggle-reader:hover {
+    background-color: #F9900D;
+    color: #000000;
+}
+
+.dark-mode #speed-control {
+    background: #1a1a1a;
+}
+
+.dark-mode #speed-control::-webkit-slider-thumb {
+    background: #232f3e;
+}
+
+.dark-mode #speed-control::-webkit-slider-thumb:hover {
+    background: #F9900D;
+}
+
+.dark-mode #voice-select {
+    background-color: #000000;
+    color: #F2F2F2;
+    border-color: #232f3e;
+}
+
+.dark-mode #voice-select:focus {
+    border-color: #232f3e;
+    box-shadow: 0 0 0 3px rgba(20, 110, 180, 0.3);
+}
+
+.dark-mode label[for="screen_reader"] {
+    background-color: #232f3e;
+    color: #F2F2F2;
+    border-color: #232f3e;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+    }
+    
+    .nav-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 15px;
+    }
+    
+    .font-size-selector-container,
+    #screen-reader-controls {
+        margin: 20px 15px;
+        padding: 15px;
+    }
+    
+    label[for="screen_reader"] {
+        margin: 15px;
+        padding: 12px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        gap: 10px;
+    }
+    
+    .nav-link {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+    
+    .sign-in-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .font-size-selector-container,
+    #screen-reader-controls {
+        margin: 15px 10px;
+        padding: 12px;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.font-size-selector-container,
+#screen-reader-controls {
+    animation: fadeIn 0.3s ease-out;
+}
+
